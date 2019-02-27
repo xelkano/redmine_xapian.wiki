@@ -27,7 +27,7 @@ _a) Xapian Core_
 
 _b) Xapian Omega_
 
-`wget https://oligarchy.co.uk/xapian/1.4.10/`
+`wget https://oligarchy.co.uk/xapian/1.4.10/xapian-omega-1.4.10.tar.xz`
 `tar -xf xapian-omega-1.4.10.tar.xz`
 `cd xapian-omega-1.4.10`
 `./configure`
