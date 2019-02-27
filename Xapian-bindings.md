@@ -19,26 +19,41 @@ dependencies
 _a) Xapian Core_
 
 `wget https://oligarchy.co.uk/xapian/1.4.10/xapian-core-1.4.10.tar.xz`
+
 `tar -xf xapian-core-1.4.10.tar.xz`
+
 `cd xapian-core-1.4.10`
+
 `./configure`
+
 `make`
+
 `sudo make install`
 
 _b) Xapian Omega_
 
 `wget https://oligarchy.co.uk/xapian/1.4.10/xapian-omega-1.4.10.tar.xz`
+
 `tar -xf xapian-omega-1.4.10.tar.xz`
+
 `cd xapian-omega-1.4.10`
+
 `./configure`
+
 `make`
+
 `sudo make install`
 
 _c) Xapian bindings_
 
 `wget https://oligarchy.co.uk/xapian/1.4.10/xapian-bindings-1.4.10.tar.xz`
+
 `tar -xf xapian-bindings-1.4.10.tar.xz`
+
 `cd xapian-bindings-1.4.10`
+
 `./configure`
+
 `make`
+
 `sudo make install`
